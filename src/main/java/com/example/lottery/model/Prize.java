@@ -1,7 +1,7 @@
 package com.example.lottery.model;
 
 public enum Prize {
-    NONE(0, "槓龜 QQ"),
+    NONE(0, "沒中..."),
     FIRST(500, "中講! 頭獎 500！"),
     SECOND(200, "中講! 貳獎 200！");
 

@@ -32,7 +32,7 @@ public class LotteryPanel extends JPanel {
         JButton drawOneBtn = new JButton("抽一次 (50元)");
         JButton drawTenBtn = new JButton("抽十次 (500元)");
 
-        resultLabel = new JLabel("請點擊抽獎！", SwingConstants.CENTER);
+        resultLabel = new JLabel("點擊抽獎", SwingConstants.CENTER);
         resultLabel.setFont(new Font("SansSerif", Font.BOLD, 20));
 
         drawOneBtn.addActionListener(e -> doDraw(1));
